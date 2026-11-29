@@ -27,6 +27,10 @@ I practised web application enumeration and testing a numerical password-reset t
 
 Completed the LoveConnect / Speed Chatting web application lab. I documented Nmap service detection, Werkzeug identification, frontend route discovery, the profile-picture upload form, upload testing, the Python reverse-shell callback, root access verification and defensive takeaways: [Speed Chatting lab notes](speed-chatting.md).
 
+## Pickle Rick — 30 November 2026
+
+Worked through the beginner web-enumeration and Linux privilege-escalation room. The notes cover Nmap, HTML source comments, `robots.txt`, Gobuster, the login page, the web command panel, Linux file navigation, filenames containing spaces and sudo permission checks. Ingredient values are not published, and the final root-access step is marked pending verification: [Pickle Rick room notes](pickle-rick.md).
+
 ## Beach Bar — 30 November 2026
 
 Completed the Beach Bar room and documented Linux process enumeration, the root-owned jukebox service, command-line credential exposure, `/proc/<PID>/cmdline`, the `/etc/passwd` entry format, root verification and defensive lessons. The discovered password and room answers are redacted: [Beach Bar lab notes](beach-bar.md).
